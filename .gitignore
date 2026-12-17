@@ -1,0 +1,31 @@
+
+# macOS system files
+.DS_Store
+
+# Xcode build files
+build/
+DerivedData/
+
+# Xcode user-specific settings
+xcuserdata/
+*.xcuserstate
+
+# Swift Package Manager build artifacts
+.build/
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Temporary files
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Secrets
+.env
+*.p12
+*.mobileprovision
